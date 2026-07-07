@@ -1,6 +1,8 @@
 import json
 import os
 
+import scores
+
 
 class Question:
     def __init__(self, prompt, answer, choices=None):
@@ -42,3 +44,7 @@ def run_quiz(questions_path=None):
             print(f"Wrong. The answer was: {q.answer}\n")
 
     print(f"Quiz complete! You scored {score}/{total}.")
+
+    name = input("Enter your name to record your score (leave blank to skip): ").strip()
+    if name:
+        scores.record_score(name, score)
