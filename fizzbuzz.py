@@ -1,3 +1,6 @@
+"""FizzBuzz: for numbers 1..n, return 'Fizz' for multiples of 3, 'Buzz' for
+multiples of 5, 'FizzBuzz' for multiples of both, and the number otherwise."""
+
 def fizzbuzz(n):
     result = []
     for i in range(1, n + 1):
